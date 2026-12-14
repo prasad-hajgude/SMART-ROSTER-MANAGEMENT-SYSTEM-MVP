@@ -2,7 +2,7 @@
 
 A browser-based workforce roster management, constraint-based scheduling, coverage validation, and change-impact analysis application built for D2C customer experience operations.
 
-- **Public Demo URL:** `<YOUR_VERCEL_DEMO_URL>`
+- **Public Demo URL:** https://smart-roster-management-system-mvp.vercel.app
 - **GitHub Repository:** https://github.com/prasad-hajgude/SMART-ROSTER-MANAGEMENT-SYSTEM-MVP
 - **Demo Video (3–5 min):** `<YOUR_LOOM_OR_DRIVE_VIDEO_URL>`
 - **LinkedIn Profile:** `<YOUR_LINKEDIN_PROFILE_URL>`
